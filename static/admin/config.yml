@@ -1,7 +1,7 @@
 backend:
   name: github
   repo: zozores/zozores-page
-  branch: develop
+  branch: main
 
 media_folder: "static/images/uploads"
 public_folder: "/images/uploads"
