@@ -24,11 +24,12 @@ Você está precisando testar a conectividade de um servidor ou contêiner com a
 Não precisa se desesperar, pequeno mafagalfo, se o servidor ou contêiner tem o shell Bash, ainda é possível testar a conectividade com outro host e porta.
 
 É só usar essa funcionalidade "secreta" do Bash:
+
 ```bash
 timeout 1 bash -c 'cat < /dev/tcp/google.com/80' && echo "Porta aberta" || echo "Porta fechada"
 ```
 
-> [!NOTE]
+> [!NOTE] Nota
 > `google.com` e a porta `80` foram só um exemplo, você deve colocar o host e a porta que você gostaria de testar a conexão no servidor ou contêiner de origem.
 
 **Mas porque isso funciona?**
@@ -38,7 +39,7 @@ Quando o Bash vê um redirecionamento apontando para um caminho que começa com 
 2. Utiliza funções de rede padrão da biblioteca C (como `socket()`, `connect()`) para estabelecer uma conexão TCP real.
 3. Cria um descritor de arquivo que o shell pode usar para ler e gravar dados nessa conexão
 
-> [!IMPORTANT]
+> [!IMPORTANT] Importante
 > Se o comando falhar mesmo estando com a sintaxe correta, é porque provavelmente o Bash foi compilado com a opção `--disable-net-redirections`, aí infelizmente não vai ser possível fazer o teste
 
 Isso só é possível de ser feito no Bash, então se você tentar fazer em outro shell isso não vai funcionar.

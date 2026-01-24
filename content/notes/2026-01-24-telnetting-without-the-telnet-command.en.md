@@ -23,7 +23,8 @@ Just use this "secret" Bash feature:
 ```bash
 timeout 1 bash -c 'cat < /dev/tcp/google.com/80' && echo "Port open" || echo "Port closed"
 ```
-> [!NOTE] 
+
+> [!NOTE]
 > `google.com` and port `80` are just examples. You should replace them with the specific host and port you want to test from your source server or container.
 
 **But why does this work?**
