@@ -52,5 +52,9 @@ mainSections = ["articles", "notes"]
   identifier = "zozores"
   globalWidget = true
 
+[umamiAnalytics]
+  websiteid = "8d881714-7929-457e-b7a7-24ccdc3193ea"
+  domain = "umami.zozor.es"
+
 [verification]
   fediverse = "@zozorest@bolha.us"
