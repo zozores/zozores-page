@@ -1,11 +1,5 @@
 ---
-title: "Bem-vindo"
+title: Bem-vindo
 ---
-{{< button href="https://lp.atlanticoavanti.com.br/bootcamp" target="_blank" >}}
-🚀 Avanti Bootcamp 🚀
-{{< /button >}}
-<br/>
-<br/>
-{{< button href="https://rosadosventos433.org.br" target="_blank" >}}
-🏕 GE Rosa dos Ventos 433/SP 🏕
-{{< /button >}}
+
+🧠 Meu cérebro atingiu a cota gratuita. 🚫 O conteúdo excedente será despejado aqui sem aviso prévio! ⚠️
