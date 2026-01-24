@@ -25,9 +25,9 @@ collections:
         - { label: "Title", name: "title", widget: "string", i18n: true }
         - { label: "Body", name: "body", widget: "markdown", i18n: true }
 
-  - name: "articles"
-    label: "Articles"
-    folder: "content/articles"
+  - name: "posts"
+    label: "Posts"
+    folder: "content/posts"
     create: true
     i18n: true
     index_file:
