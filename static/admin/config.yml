@@ -22,8 +22,20 @@ collections:
       label: "Index"
       icon: "home"
       fields:
-        - { label: "Title", name: "title", widget: "string", i18n: true }
-        - { label: "Body", name: "body", widget: "markdown", i18n: true }
+        - {
+            label: "Title",
+            name: "title",
+            widget: "string",
+            i18n: true,
+            required: true,
+          }
+        - {
+            label: "Body",
+            name: "body",
+            widget: "markdown",
+            i18n: true,
+            required: false,
+          }
 
   - name: "posts"
     label: "Posts"
@@ -39,22 +51,68 @@ collections:
         - { label: "Body", name: "body", widget: "markdown", i18n: true }
     slug: "{{year}}-{{month}}-{{day}}-{{title | localize}}"
     fields:
-      - { label: "Title", name: "title", widget: "string", i18n: true }
-      - { label: "Draft", name: "draft", widget: "boolean" }
-      - { label: "Date", name: "date", widget: "datetime" }
+      - {
+          label: "Title",
+          name: "title",
+          widget: "string",
+          i18n: true,
+          required: true,
+        }
+      - { label: "Draft", name: "draft", widget: "boolean", required: false }
+      - { label: "Date", name: "date", widget: "datetime", required: true }
       - {
           label: "Description",
           name: "description",
           widget: "string",
           i18n: true,
+          required: false,
         }
-      - { label: "External URL", name: "externalUrl", widget: "string" }
-      - { label: "Featured Image", name: "featureimage", widget: "image" }
-      - { label: "Tags", name: "tags", widget: "list", i18n: true }
-      - { label: "Categories", name: "categories", widget: "list", i18n: true }
-      - { label: "Series", name: "series", widget: "list", i18n: true }
-      - { label: "Series Order", name: "series_order", widget: "number" }
-      - { label: "Body", name: "body", widget: "markdown", i18n: true }
+      - {
+          label: "External URL",
+          name: "externalUrl",
+          widget: "string",
+          required: false,
+        }
+      - {
+          label: "Featured Image",
+          name: "featureimage",
+          widget: "image",
+          required: false,
+        }
+      - {
+          label: "Tags",
+          name: "tags",
+          widget: "list",
+          i18n: true,
+          required: false,
+        }
+      - {
+          label: "Categories",
+          name: "categories",
+          widget: "list",
+          i18n: true,
+          required: false,
+        }
+      - {
+          label: "Series",
+          name: "series",
+          widget: "list",
+          i18n: true,
+          required: false,
+        }
+      - {
+          label: "Series Order",
+          name: "series_order",
+          widget: "number",
+          required: false,
+        }
+      - {
+          label: "Body",
+          name: "body",
+          widget: "markdown",
+          i18n: true,
+          required: false,
+        }
 
   - name: "notes"
     label: "Notes"
@@ -70,19 +128,65 @@ collections:
         - { label: "Body", name: "body", widget: "markdown", i18n: true }
     slug: "{{year}}-{{month}}-{{day}}-{{title | localize}}"
     fields:
-      - { label: "Title", name: "title", widget: "string", i18n: true }
-      - { label: "Draft", name: "draft", widget: "boolean" }
-      - { label: "Date", name: "date", widget: "datetime" }
+      - {
+          label: "Title",
+          name: "title",
+          widget: "string",
+          i18n: true,
+          required: true,
+        }
+      - { label: "Draft", name: "draft", widget: "boolean", required: false }
+      - { label: "Date", name: "date", widget: "datetime", required: true }
       - {
           label: "Description",
           name: "description",
           widget: "string",
           i18n: true,
+          required: false,
         }
-      - { label: "External URL", name: "externalUrl", widget: "string" }
-      - { label: "Featured Image", name: "featureimage", widget: "image" }
-      - { label: "Tags", name: "tags", widget: "list", i18n: true }
-      - { label: "Categories", name: "categories", widget: "list", i18n: true }
-      - { label: "Series", name: "series", widget: "list", i18n: true }
-      - { label: "Series Order", name: "series_order", widget: "number" }
-      - { label: "Body", name: "body", widget: "markdown", i18n: true }
+      - {
+          label: "External URL",
+          name: "externalUrl",
+          widget: "string",
+          required: false,
+        }
+      - {
+          label: "Featured Image",
+          name: "featureimage",
+          widget: "image",
+          required: false,
+        }
+      - {
+          label: "Tags",
+          name: "tags",
+          widget: "list",
+          i18n: true,
+          required: false,
+        }
+      - {
+          label: "Categories",
+          name: "categories",
+          widget: "list",
+          i18n: true,
+          required: false,
+        }
+      - {
+          label: "Series",
+          name: "series",
+          widget: "list",
+          i18n: true,
+          required: false,
+        }
+      - {
+          label: "Series Order",
+          name: "series_order",
+          widget: "number",
+          required: false,
+        }
+      - {
+          label: "Body",
+          name: "body",
+          widget: "markdown",
+          i18n: true,
+          required: false,
+        }
