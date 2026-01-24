@@ -4,7 +4,7 @@ enableCodeCopy = true
 showViews = true
 showLikes = true
 smartTOC = true
-mainSections = ["articles", "notes"]
+mainSections = ["posts", "notes"]
 
 [homepage]
   showRecent = true

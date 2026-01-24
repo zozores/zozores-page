@@ -1,6 +1,6 @@
 [[main]]
-name = "Artigos"
-pageRef = "articles"
+name = "Postagens"
+pageRef = "posts"
 weight = 10
 
 [[main]]
