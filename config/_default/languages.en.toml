@@ -13,15 +13,15 @@ title = "@zozores"
 
 [params.author]
   name = "Thiago (Zozô) Ozores"
-  headline = "Staff SRE | Teacher | Scout"
-  bio = "Staff SRE | Teacher | Scout"
-  image = "img/courage.jpg"
+  headline = "Platform Engineer | SRE | Teacher | Scoutmaster"
+  bio = "Platform Engineer | SRE | Teacher | Scoutmaster"
+  image = "img/profile_cartoon.png"
   links = [
     { linkedin = "https://www.linkedin.com/in/tozores" },
     { github = "https://github.com/zozores" },
     { gitlab = "https://gitlab.com/zozores" },
     { codeberg = "https://codeberg.org/zozores" },
     { bluesky = "https://bsky.app/profile/zozor.es" },
-    { mastodon = "https://social.zozo.pro.br/@zozo" },
+    { mastodon = "https://bolha.us/@zozorest" },
     { dev = "https://dev.to/zozores" },
   ]
