@@ -21,7 +21,7 @@ series_order: null
 
 Você está precisando testar a conectividade de um servidor ou contêiner com algum outro host e porta, mas não tem o comando \`telnet\` e nenhum outro comando alternativo que faça a mesma função neste?
 
-Não precisa se desesperar, pequeno mafagalfo, se o servidor ou contêiner tem o shell Bash, ainda é possível testar a conectividade com outro host e porta.
+Não precisa se desesperar, pequeno mafagafo, se o servidor ou contêiner tem o shell Bash, ainda é possível testar a conectividade com outro host e porta.
 
 É só usar essa funcionalidade "secreta" do Bash:
 

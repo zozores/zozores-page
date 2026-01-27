@@ -16,7 +16,7 @@ series: []
 
 Do you need to test connectivity between a server or container and another host/port, but the `telnet` command (or any other equivalent tool) is missing?
 
-Don't despair, my friend. If your server or container has the Bash shell, you can still test connectivity to any host and port.
+Don't despair, my young mafagafo. If your server or container has the Bash shell, you can still test connectivity to any host and port.
 
 Just use this "secret" Bash feature:
 
